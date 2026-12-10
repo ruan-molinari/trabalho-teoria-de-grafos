@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "/Users/ruan/faculdade/trabalho-teoria-de-grafos/.venv/bin/python",
+  "-m",
+  "ipykernel_launcher",
+  "-f",
+  "{connection_file}"
+ ],
+ "display_name": "Python (venv grafos)",
+ "language": "python",
+ "metadata": {
+  "debugger": true
+ }
+}
